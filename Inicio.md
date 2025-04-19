@@ -1,5 +1,7 @@
 Esse tutorial é focado no **GH2 Deluxe, versão 2.0**. Serve pro GH2 original? Sim, mas não vejo motivo para usar o GH2 original.
 
+Sobre tutorial em vídeo: Eu não tenho o ambiente certo para gravar e editar um vídeo. No entanto, esse tutorial é para uso livre para quem quiser usar como roteiro (isso depois que eu tiver escrito mais partes...)
+
 # Requisitos estimados
 * Windows 10/11 **64-bits** ou Linux **64-bits** - Eu acho que alguns dos programas usados não tem versões de 32 bits
 * PC capaz de rodar o GH2 no [PCSX2](https://pcsx2.net/) - hoje é bem leve até
@@ -12,12 +14,12 @@ Organize uma pasta especifica para o que for mexer na ISO. Para o tutorial, vou 
 
 
 # Programas usados e links
-### Base do jogo:
+### Base do jogo
 https://github.com/Milohax-archive/Guitar-Hero-II-Deluxe/releases/tag/2.0_Release
 
 Baixe o "GH2DX-2.0-PS2-standalone_split.zip.001" e o "GH2DX-2.0-PS2-standalone_split.zip.002".
 
-### Arkhelper/Mackiloha:
+### Arkhelper/Mackiloha
 https://github.com/PikminGuts92/Mackiloha/releases/tag/v1.3.2
 
 Baixe o "Mackiloha_v1.3.2-win-x64.zip".
@@ -42,13 +44,17 @@ No entanto, terá partes de como usar as animações e eventos (luzes) na chart,
 
 # Sobre programas antigos
 
-"Cade o GHEX? DTB Editor?..." Não vou usar programas antigos nesse tutorial, pois todos eles foram ultrapassados por programas mais novos
+"Cade o GHEX? DTB Editor?..." Não vou usar programas antigos nesse tutorial, pois todos eles foram ultrapassados por programas mais novos:
 
 * GHEX e Ark expander -> Arkhelper (e apesar de não ter sido proposital, o ghex não funciona com o GH2 Deluxe)
 * Milo explorer -> superfreq
 * dtb editor -> dtab (dta são arquivos de texto, muito mais fácil para editar)
 * Setlist Patcher - não é necessário porque o bug das nomes não aparecem quando se chega a 70 músicas foi corrigido	
 * Guitar Wizard - deve rodar cheio de problemas no GH2 deluxe, porque ele interage com os scripts do GH2. E no deluxe boa parte foi alterado.
+
+Já tem bastante tutorial de como usar esses ai, e caso por algum motivo precise usar esses programas antigo, da pra achar por ai.
+
+
 
 
 
