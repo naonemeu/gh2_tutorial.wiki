@@ -1,4 +1,5 @@
-# Porque não manter o nome das músicas que nem os hacks antigos?
+## "Porque não manter o nome das músicas que nem os hacks antigos?"
+
 Fica feio, sinceramente, ainda mais que da pra mexer livremente nos arquivos, ao contrário do que era no GHEX ou o ARK Expander.
 Lembre-se que você vai ver esses mesmos arquivos varias vezes.
 
