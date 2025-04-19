@@ -49,6 +49,12 @@ https://github.com/mtolly/onyx/releases/tag/20240928
 Baixe o "onyx-20240928-windows-x64.exe".
 Para o GH2, serve para criar definições da música e converter para VGS.
 
+### Arson-fmt
+https://github.com/hmxmilohax/arson/releases
+
+Baixe o "arson-fmt.exe"
+Serve para formatar melhor os arquivos DTA
+
 ## Recomendados
 ### Notepad++
 https://notepad-plus-plus.org/
