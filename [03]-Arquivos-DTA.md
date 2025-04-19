@@ -1,9 +1,39 @@
 # Sobre
 Além do executável do GH2, o famoso "SLUS" que na verdade é um [ELF](https://pt.wikipedia.org/wiki/Executable_and_Linkable_Format), boa parte do funcionamento do GH2 depende de scripts chamados "DTA", que é o formato de script usado pela HMX.
 
-Os DTA que são relevantes para fazer um GH2 modificado se encontram na pasta "config" e "ui" do ARK extraído
+# DTA ou DTB?
+DTBs precisam de programas específicos para serem usados, e também são muito limitados na questão de editar o script, pois a interface é estruturado em arvores. Você vai encontrar muito [código assim](https://pt.wikipedia.org/wiki/%C3%81rvore_(estrutura_de_dados)) ao tentar editar direto em DTB
+
+DTAs são editados como texto e isso deixa muito mais intuitivo pra mexer, já que se parece mais com uma linguagem de programação (baseado em [Lisp](https://pt.wikipedia.org/wiki/Lisp)). É muito mais fácil encontrar onde tal texto é usado, como mudar sequencias de código do próprio jogo... Não é por tanto que os mods Deluxe fazem coisas que seriam muito entediantes e confusas se o programa usado fosse que nem o DTB Editor.
+
+# Sintaxe
+Em mais detalhes no [tutorial do marf](https://archives.somnolescent.net/web/mari_v3/games/gh2/tutorials/an-introduction-to-data-array/) (em inglês)
+
+Tudo no DTA ou está coberto em:
+* {} -> Função a ser executada. os scripts da pasta ui, que controlam as telas do jogo, costumam ter mais esse tipo.
+* () -> Vetor. É usado em tudo também, mas na pasta config, todos(?) os scripts contem somente esse tipo, já que servem para definir dados
+
+Uma linha de DTA escrita dessa forma:
+
+```(frutas ("Batata" "Pera" "Maça"))```
+
+Nos próximos tópicos vai ter alguns tutoriais de como mexer melhor em DTA, que talvez clareie o entedimento
+
+É o equivalente a:
+```
+int fruits[3];
+fruits[0] = "Batata"
+fruits[1] = "Pera"
+fruits[2] = "Maça"
+```
+
+**Nota: O GH2 tem suporte a texto com acentuação e "ç", porem, é necessário converter o texto para ANSI antes!** 
+
+
 
 # DTAs relevantes
+Os DTA que são relevantes para fazer um GH2 modificado se encontram na pasta "config" e "ui" do ARK extraído
+
 ## Pasta config
 * campaign.dta:
 **Arquivo importante!**  Guarda o arquivo da setlist principal, vai ser usado toda vez que for colocar uma música na lista
@@ -33,3 +63,24 @@ Configura os arquivos para serem usados como previa no menu, os "metaloops".
 Configura quais textos de loadings vão ser usados para cada modo.
 
 ## Pasta ui
+* Pasta eng (locale):
+Contem todo o texto que o jogo usa. Todo o script dessa pasta tem o formato: ```(variavel_em_minusculo "texto")```
+
+* carrer.dta:
+Contem todo o script de como os menus do modo carreira funcionam. Sabia que daqui tem como desabilitar o botão das outras dificuldades? (O Anime Hero queria isso)
+
+* game.dta:
+Contem o script da parte que você toca a música. 
+
+* init.dta:
+Um dos primeiros scripts que o GH2 roda. Pode ser usado para configurar algo por variável: ```{set $trackspd 1.0}```
+
+* main.dta:
+Contem o script do menu principal
+
+* options.dta:
+Contem o script do menu de opções
+
+* practice.dta / quickplay.dta
+Contem o script da lista de seleção de músicas de cada modo
+
