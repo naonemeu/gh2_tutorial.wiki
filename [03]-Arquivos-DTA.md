@@ -17,8 +17,6 @@ Uma linha de DTA escrita dessa forma:
 
 ```(frutas ("Batata" "Pera" "Maça"))```
 
-Nos próximos tópicos vai ter alguns tutoriais de como mexer melhor em DTA, que talvez clareie o entedimento
-
 É o equivalente a:
 ```
 int fruits[3];
@@ -29,7 +27,7 @@ fruits[2] = "Maça"
 
 **Nota: O GH2 tem suporte a texto com acentuação e "ç", porem, é necessário converter o texto para ANSI antes!** 
 
-
+Nos próximos tópicos vai ter alguns tutoriais de como mexer melhor em DTA, que talvez clareie o entedimento
 
 # DTAs relevantes
 Os DTA que são relevantes para fazer um GH2 modificado se encontram na pasta "config" e "ui" do ARK extraído
