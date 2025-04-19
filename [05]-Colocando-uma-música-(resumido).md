@@ -78,6 +78,13 @@ Isso sera feito muitas vezes, por isso, na pasta **D:\gh2tuto**, crie um arquivo
 
 O Arkhelper vai gerar o novo arquivo HDR/ARK, direto na pasta onde foi extraído
 
+# Pasta ISO
+Abra o SYSTEM.CNF e mude a linha
+```BOOT2 = cdrom0:\GHCE_000.02;1```
+para
+```BOOT2 = cdrom0:\GH2DEBUG.ELF;1```
+
+Isso vai fazer o jogo rodar com o executável de debug, mostrando onde que está o problema se tiver erros.
 
 # Gerando a ISO
 
@@ -91,7 +98,7 @@ Coloque o que está **dentro** da pasta ISO para a janela, e preencha o publishe
 
 Coloque o local para salvar a ISO (exemplo: D:\gh2tuto\test.iso) e clique OK para tudo
 
-Teste no pcsx2 e 
+Teste no PCSX2 e olhe com atenção no console para qualquer "TLB MISS" - isso significa que o jogo não vai rodar no PS2 real.
 
 
 
