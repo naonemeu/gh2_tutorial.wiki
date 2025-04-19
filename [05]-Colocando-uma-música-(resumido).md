@@ -8,6 +8,8 @@ Eu na época no GHEX sonhava de ter um jeito pratico de ter as músicas com o no
 ## Pasta songs
 Considere que já tenha uma chart pronta: https://github.com/naonemeu/gh2_tutorial/blob/main/files/songs/money.zip
 
+Nota: Essa chart tem todas as dificuldades na guitarra, animações de banda e luzes.
+
 Coloque a pasta "money" dentro da pasta "songs"
 
 ![](https://raw.githubusercontent.com/naonemeu/gh2_tutorial/refs/heads/main/img/colocando/img01_songs.png)
@@ -34,7 +36,9 @@ Antes, converta a formatação do texto para ANSI:
 
 Crie os dados da música para que possa ser referenciada:
 ```
-;Para músicas sem faixas separadas, recomenda se ter 3 faixas: 2 para os lados, e uma vazia, pois o jogo obriga a ter faixa para a guitarra e o baixo. Para que a música inteira não fique mudo quando errar, coloque o audio dos instrumentos para a ultima faixa
+;Para músicas sem faixas separadas, recomenda se ter 3 faixas: 2 para os lados, e uma vazia, 
+;pois o jogo obriga a ter faixa para a guitarra e o baixo. 
+;Para que a música inteira não fique mudo quando errar, coloque o audio dos instrumentos para a ultima faixa
 (money
    (name
       "1406") ;Nome, aceita acentos
@@ -43,8 +47,9 @@ Crie os dados da música para que possa ser referenciada:
    (caption performed_by)
    (song
       (name songs/money/money) ;local do arquivo .vgs (audio)
-   (tracks ((guitar 2) (bass 2) (fake 2))) ;Canal de faixa da guitarra e baixo. "fake" é um canal criado no deluxe 2.0 para substituir a bateria
-      (pans (-1.0 1.0 0.0)) ;Lado do audio. Todo canal é tratado como mono por padrão no jogo
+   (tracks ((guitar 2) (bass 2) (fake 2))) ;Canal de faixa da guitarra e baixo. 
+      ;"fake" é um canal criado no deluxe 2.0 para substituir a bateria quando não tem faixa de bateria separada.
+      (pans (-1.0 1.0 0.0)) ;Lado do audio. Todo canal é tratado como mono por padrão no jogo, por isso, ajuste os lados.
       (vols (0.0 0.0 0.0)) ;Serve somente para diminuir o audio. em Decibels
       (cores (-1 -1 -1)) ;Efeito de eco. Use somente se tiver faixa separada
       (midi_file songs/money/money.mid)) ;local do arquivo  .mid
@@ -62,8 +67,39 @@ Crie os dados da música para que possa ser referenciada:
    (quickplay
       (character_outfit classic)
       (guitar lespaul)
-      (venue arena) ;é usado no modo de atração
+      (venue arena)) ;é usado no modo de atração
 )
 ```
+
+## Recompilando a ARK
+Isso sera feito muitas vezes, por isso, na pasta **D:\gh2tuto**, crie um arquivo com a extensão .bat, "repack.bat" ou algo assim, e cole isso:
+
+```arkhelper dir2ark -n MAIN -v 3 -s 4294967291 -l error "ext" "ISO/GEN"```
+
+O Arkhelper vai gerar o novo arquivo HDR/ARK, direto na pasta onde foi extraído
+
+
+# Gerando a ISO
+
+Abra o ImgBurn, e selecione a opção de gerar uma imagem com base em pasta:
+
+![](https://raw.githubusercontent.com/naonemeu/gh2_tutorial/refs/heads/main/img/colocando/img03_imgburn_4.jpg)
+
+Coloque o que está **dentro** da pasta ISO para a janela, e preencha o publisher (o resto é opcional)
+
+![](https://raw.githubusercontent.com/naonemeu/gh2_tutorial/refs/heads/main/img/colocando/img04_imgburn_build.jpg)
+
+Coloque o local para salvar a ISO (exemplo: D:\gh2tuto\test.iso) e clique OK para tudo
+
+Teste no pcsx2 e 
+
+
+
+
+
+
+
+
+
 
 
