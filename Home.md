@@ -12,6 +12,8 @@ Escopo do tutorial:
 
 Fora do escopo:
 * Tutorial de charting (Como criar do zero, BPM, notas...)
+* Modificar GH1: Apesar de ser da Harmonix, há suas diferenças nos detalhes
+* Modificar GH3: Engine completamente diferente, nada aqui se aplica ao GH3
 
 Créditos a:
 * Milohax - https://github.com/hmxmilohax
