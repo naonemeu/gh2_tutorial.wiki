@@ -12,3 +12,7 @@ Escopo do tutorial:
 
 Fora do escopo:
 * Tutorial de charting (Como criar do zero, BPM, notas...)
+
+Créditos a:
+Milohax - https://github.com/hmxmilohax
+marf - https://archives.somnolescent.net/web/mari_v3/games/gh2/tutorials/
