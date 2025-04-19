@@ -1,26 +1,59 @@
 Esse tutorial é focado no **GH2 Deluxe, versão 2.0**. Serve pro GH2 original? Sim, mas não vejo motivo para usar o GH2 original.
 
-## Requisitos estimados
+# Requisitos estimados
 * Windows 10/11 **64-bits** ou Linux **64-bits** - Eu acho que alguns dos programas usados não tem versões de 32 bits
 * PC capaz de rodar o GH2 no [PCSX2](https://pcsx2.net/) - hoje é bem leve até
 * Bastante espaço livre no disco para salvar os projetos/charts e a ISO, no mínimo uns 10GB serão usados somente para ISOs de teste e as charts soltas
 
-## Pastas
+# Pastas
 Organize uma pasta especifica para o que for mexer na ISO. Para o tutorial, vou colocar tudo numa pasta chamada **D:\gh2tuto**. Não precisa ser exatamente esse local, esse nome, e nessa pasta, mas, para facilitar na hora de mexer, faça algo parecido.
 
 ![](https://raw.githubusercontent.com/naonemeu/gh2_tutorial/refs/heads/main/img/inicio/img01_folder.jpg)
 
-## Programas usados e links
-* Base do jogo:
+
+# Programas usados e links
+### Base do jogo:
 https://github.com/Milohax-archive/Guitar-Hero-II-Deluxe/releases/tag/2.0_Release
 
-Você encontra aqui o link do jogo base.
-Baixe o "GH2DX-2.0-PS2-standalone_split.zip.001" e o "GH2DX-2.0-PS2-standalone_split.zip.002"
+Baixe o "GH2DX-2.0-PS2-standalone_split.zip.001" e o "GH2DX-2.0-PS2-standalone_split.zip.002".
 
-* Arkhelper/Mackiloha:
+### Arkhelper/Mackiloha:
 https://github.com/PikminGuts92/Mackiloha/releases/tag/v1.3.2
 
-Programa usado para (des)compactar o "ARK" - que é o arquivo de guarda todo o GH2.
-Baixe o "Mackiloha_v1.3.2-win-x64.zip"
+Baixe o "Mackiloha_v1.3.2-win-x64.zip".
+Programa usado para (des)compactar o "ARK" - que é o arquivo de guarda todo o conteúdo do GH2.
+
+### dtab
+https://github.com/mtolly/dtab/releases/tag/v1.2.1
+
+Baixe o "dtab-v1.2.1-windows-x64.zip".
+Programa complementar do Arkhelper, usado para converter scripts "dtb" para "dta" (texto!).
+
+
+### Onyx
+https://github.com/mtolly/onyx/releases/tag/20240928
+
+Baixe o "onyx-20240928-windows-x64.exe".
+Para o GH2, serve para criar definições da música e converter para VGS.
+
+**Esse tutorial não vai conter partes sobre charting. Isso precisaria de um tutorial separado.** 
+
+No entanto, terá partes de como usar as animações e eventos (luzes) na chart, inclusive de "como deixar a banda animada"
+
+# Sobre programas antigos
+
+"Cade o GHEX? DTB Editor?..." Não vou usar programas antigos nesse tutorial, pois todos eles foram ultrapassados por programas mais novos
+
+* GHEX e Ark expander -> Arkhelper (e apesar de não ter sido proposital, o ghex não funciona com o GH2 Deluxe)
+* Milo explorer -> superfreq
+* dtb editor -> dtab (dta são arquivos de texto, muito mais fácil para editar)
+* Setlist Patcher - não é necessário porque o bug das nomes não aparecem quando se chega a 70 músicas foi corrigido	
+* Guitar Wizard - deve rodar cheio de problemas no GH2 deluxe, porque ele interage com os scripts do GH2. E no deluxe boa parte foi alterado.
+
+
+
+
+
+
 
 
