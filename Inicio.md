@@ -1,5 +1,7 @@
 Esse tutorial é focado no **GH2 Deluxe, versão 2.0**. Serve pro GH2 original? Sim, mas não vejo motivo para usar o GH2 original.
 
+O texto é voltado para uma modificação para criar uma setlist de carreira - que nem os hacks antigos, mas pode ser usado para complementar uma ISO criada colocando música pelo Onyx
+
 Sobre tutorial em vídeo: Eu não tenho o ambiente certo para gravar e editar um vídeo. No entanto, esse tutorial é para uso livre para quem quiser usar como roteiro (isso depois que eu tiver escrito mais partes...)
 
 # Requisitos estimados
