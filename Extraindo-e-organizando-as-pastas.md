@@ -97,3 +97,13 @@ Se tiver feito certo, vai aparecer isso no fim, **com arquivos com extensão .dt
 [15:34:32 INF] Converted 149 of 149 scripts
 [15:34:32 INF] Finished extracting ark in 00:00:25.5857579
 ```
+
+# Olhando a pasta extraída
+Antes, veja se a pasta "ext" e o arquivo "MAIN_0.ARK" tem tamanhos quase iguais.
+```
+ext: 2,48 GB (2.664.005.361 bytes)
+MAIN_0.ARK: 2,48 GB (2.664.602.191 bytes)
+```
+Se for muito diferente, algo de errado pode ter acontecido na hora de extrair. Delete a pasta ext e faça de novo, vendo se está certo os comandos.
+
+"Pode deletar os arquivos da pasta songs para ficar mais leve?" Sim (exceto o _blinktrack), mas é preciso editar alguns arquivos .dta para tirar as referencias dessas músicas que foram deletadas - será feito no próximo tópico
