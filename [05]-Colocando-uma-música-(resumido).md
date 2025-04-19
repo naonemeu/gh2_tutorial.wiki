@@ -1,0 +1,69 @@
+# Porque não manter o nome das músicas que nem os hacks antigos?
+Fica feio, sinceramente, ainda mais que da pra mexer livremente nos arquivos, ao contrário do que era no GHEX ou o ARK Expander.
+Lembre-se que você vai ver esses mesmos arquivos varias vezes.
+
+Eu na época no GHEX sonhava de ter um jeito pratico de ter as músicas com o nome certo.
+
+# Mexendo na ARK
+## Pasta songs
+Considere que já tenha uma chart pronta: https://github.com/naonemeu/gh2_tutorial/blob/main/files/songs/money.zip
+
+Coloque a pasta "money" dentro da pasta "songs"
+
+![](https://raw.githubusercontent.com/naonemeu/gh2_tutorial/refs/heads/main/img/colocando/img01_songs.png)
+
+## Pasta config
+### campaign.dta
+Coloque o nome interno da música na lista:
+```
+(order
+   (battle money possum heartshapedbox salvation strutter shoutatthedevil)
+   (small1)
+   (small2)
+   (big)
+   (theatre)
+   (fest)
+   (arena)
+   (stone)
+)
+```
+### songs.dta
+Antes, converta a formatação do texto para ANSI:
+
+![](https://raw.githubusercontent.com/naonemeu/gh2_tutorial/refs/heads/main/img/colocando/img02_ansi.png)
+
+Crie os dados da música para que possa ser referenciada:
+```
+;Para músicas sem faixas separadas, recomenda se ter 3 faixas: 2 para os lados, e uma vazia, pois o jogo obriga a ter faixa para a guitarra e o baixo. Para que a música inteira não fique mudo quando errar, coloque o audio dos instrumentos para a ultima faixa
+(money
+   (name
+      "1406") ;Nome, aceita acentos
+   (artist
+      "Mamonas Assassinas") ;Também aceita acentos
+   (caption performed_by)
+   (song
+      (name songs/money/money) ;local do arquivo .vgs (audio)
+   (tracks ((guitar 2) (bass 2) (fake 2))) ;Canal de faixa da guitarra e baixo. "fake" é um canal criado no deluxe 2.0 para substituir a bateria
+      (pans (-1.0 1.0 0.0)) ;Lado do audio. Todo canal é tratado como mono por padrão no jogo
+      (vols (0.0 0.0 0.0)) ;Serve somente para diminuir o audio. em Decibels
+      (cores (-1 -1 -1)) ;Efeito de eco. Use somente se tiver faixa separada
+      (midi_file songs/money/money.mid)) ;local do arquivo  .mid
+	  
+   (song_vs ;para o modo versus
+      (name songs/money/money)
+      (tracks ((guitar (2)) (bass 2)))
+      (pans (-1.0 1.0 0.0))
+      (vols (0.0 0.0 0.0))
+      (cores (-1 -1 -1))
+      (midi_file songs/money/money.mid)) 
+
+   (anim_tempo kTempoMedium) ;kTempoMedium ou kTempoFast (acima de ~160BPM)
+   (preview 72860 102860) ;Previa, em ms
+   (quickplay
+      (character_outfit classic)
+      (guitar lespaul)
+      (venue arena) ;é usado no modo de atração
+)
+```
+
+
