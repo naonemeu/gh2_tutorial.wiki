@@ -147,3 +147,15 @@ Procure pela definição "song", e delete ou comente tudo que na to bloco:
    ; #endif
 )
 ```
+
+## Deletando as músicas
+Basta ir na pasta songs e retirar tudo que não está mais sendo referenciado pelo DTA. **Não delete o _blinktrack**
+```
+_blinktrack
+heartshapedbox
+possum
+salvation
+shoutatthedevil
+strutter
+surrender
+```
