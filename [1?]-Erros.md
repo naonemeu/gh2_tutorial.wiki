@@ -25,3 +25,11 @@ Olhe qual arquivo está na linha:
 ```Unhandled Exception: ArkHelper.Exceptions.DTBParseException: dtab.exe was unable to parse file from 'ark\config\malformated.dta'```
 
 e corrija os () / {} 
+
+# GH2
+## Trava / TLB Miss somente na venue 4 ao 8
+Verifique se na guitarra não há eventos locais se ativando mais do que uma vez, exemplo:
+
+solo_on -> wail_on -> wail_off -> solo_on (trava! não teve solo_off antes do segundo solo_on)
+
+solo_on -> wail_on -> wail_off -> solo_off -> solo_on (não trava)
