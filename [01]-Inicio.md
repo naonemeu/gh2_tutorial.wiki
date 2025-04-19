@@ -1,8 +1,16 @@
+# Sobre
 Esse tutorial é focado no **GH2 Deluxe, versão 2.0**. Serve pro GH2 original? Sim, mas não vejo motivo para usar o GH2 original.
 
 O texto é voltado para uma modificação para criar uma setlist de carreira - que nem os hacks antigos, mas pode ser usado para complementar uma ISO criada colocando música pelo Onyx
 
+## Tutorial em vídeo?
 Sobre tutorial em vídeo: Eu não tenho o ambiente certo para gravar e editar um vídeo. No entanto, esse tutorial é para uso livre para quem quiser usar como roteiro (isso depois que eu tiver escrito mais partes...)
+
+## Charts?
+
+**Esse tutorial não vai conter partes sobre charting no geral. Isso precisaria de um tutorial separado.** 
+
+No entanto, terá partes de como usar as animações e eventos (luzes) na chart, inclusive de "como deixar a banda animada"
 
 # Requisitos estimados
 * Windows 10/11 **64-bits** ou Linux **64-bits** - Eu acho que alguns dos programas usados não tem versões de 32 bits
@@ -16,6 +24,7 @@ Organize uma pasta especifica para o que for mexer na ISO. Para o tutorial, vou 
 
 
 # Programas usados e links
+## Necessários
 ### Base do jogo
 https://github.com/Milohax-archive/Guitar-Hero-II-Deluxe/releases/tag/2.0_Release
 
@@ -40,9 +49,11 @@ https://github.com/mtolly/onyx/releases/tag/20240928
 Baixe o "onyx-20240928-windows-x64.exe".
 Para o GH2, serve para criar definições da música e converter para VGS.
 
-**Esse tutorial não vai conter partes sobre charting. Isso precisaria de um tutorial separado.** 
+## Recomendados
+### Notepad++
+https://notepad-plus-plus.org/
 
-No entanto, terá partes de como usar as animações e eventos (luzes) na chart, inclusive de "como deixar a banda animada"
+Bom editor de texto para ser usado em edição de DTA (scripts) do jogo. Se nunca usou nada alem do bloco de notas, baixe. Caso use uma IDE, tipo o VS Code, também serve, mas não sei se tem config. de sintaxe de dta para o vs code.
 
 # Sobre programas antigos
 
