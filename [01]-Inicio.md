@@ -49,12 +49,12 @@ No entanto, terá partes de como usar as animações e eventos (luzes) na chart,
 "Cade o GHEX? DTB Editor?..." Não vou usar programas antigos nesse tutorial, pois todos eles foram ultrapassados por programas mais novos:
 
 * GHEX e Ark expander -> Arkhelper (e apesar de não ter sido proposital, o ghex não funciona com o GH2 Deluxe)
-* Milo explorer -> superfreq
+* Milo explorer -> superfreq (O superfreq suporta imagens com transparência!)
 * dtb editor -> dtab (dta são arquivos de texto, muito mais fácil para editar)
 * Setlist Patcher - não é necessário porque o bug das nomes não aparecem quando se chega a 70 músicas foi corrigido	
 * Guitar Wizard - deve rodar cheio de problemas no GH2 deluxe, porque ele interage com os scripts do GH2. E no deluxe boa parte foi alterado.
 
-Já tem bastante tutorial de como usar esses ai, e caso por algum motivo precise usar esses programas antigo, da pra achar por ai.
+Já tem bastante tutorial de como usar esses ai, e caso por algum motivo precise usar esses programas antigo, você acha.
 
 
 
