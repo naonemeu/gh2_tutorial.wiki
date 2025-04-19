@@ -1,6 +1,6 @@
 Esse tutorial é focado no **GH2 Deluxe, versão 2.0**. Serve pro GH2 original? Sim, mas não vejo motivo para usar o GH2 original.
 
-# Requisitos estimados
+## Requisitos estimados
 * Windows 10/11 **64-bits** ou Linux **64-bits** - Eu acho que alguns dos programas usados não tem versões de 32 bits
 * PC capaz de rodar o GH2 no [PCSX2](https://pcsx2.net/) - hoje é bem leve até
 * Bastante espaço livre no disco para salvar os projetos/charts e a ISO, no mínimo uns 10GB serão usados somente para ISOs de teste e as charts soltas
