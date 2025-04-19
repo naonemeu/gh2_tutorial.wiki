@@ -86,3 +86,8 @@ Contem o script do menu de opções
 * practice.dta / quickplay.dta
 Contem o script da lista de seleção de músicas de cada modo
 
+## Documentação (Milohax)
+https://github.com/Milohax-archive/Guitar-Hero-II-Deluxe/tree/2.0/_ark
+
+Os DTAs nesse repositório estão comentados (em inglês) descrevendo melhor o seu funcionamento. Veja principalmente os da pasta config
+
