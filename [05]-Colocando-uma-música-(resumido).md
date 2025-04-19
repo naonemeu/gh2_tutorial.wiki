@@ -88,6 +88,8 @@ Isso vai fazer o jogo rodar com o executável de debug, mostrando onde que está
 
 # Gerando a ISO
 
+"Tem um jeito automático de gerar ISO?" Sim, mas será explicado depois
+
 Abra o ImgBurn, e selecione a opção de gerar uma imagem com base em pasta:
 
 ![](https://raw.githubusercontent.com/naonemeu/gh2_tutorial/refs/heads/main/img/colocando/img03_imgburn_4.jpg)
