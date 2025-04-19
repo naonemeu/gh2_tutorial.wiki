@@ -55,6 +55,11 @@ https://github.com/hmxmilohax/arson/releases
 Baixe o "arson-fmt.exe"
 Serve para formatar melhor os arquivos DTA
 
+### ImgBurn 2.5.0.0
+http://www.oldversion.com/windows/download/imgburn-2-5-0-0
+
+Essa versão em especifico, pois as novas tem um bug que impede de gerar ISOs formatadas pro PS2. 
+
 ## Recomendados
 ### Notepad++
 https://notepad-plus-plus.org/
