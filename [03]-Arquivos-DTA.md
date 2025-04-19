@@ -11,7 +11,7 @@ Em mais detalhes no [tutorial do marf](https://archives.somnolescent.net/web/mar
 
 No básico, o DTA é mais limitado comparado a uma linguagem de script completa, e para o GH2, é mais voltado para executar funções do executavel, configurar e guardar dados, e condicionais (if, else...)
 
-Quanto ao if else, o DTA também tem o [pre-processador](https://www.inf.ufpr.br/cursos/ci067/Docs/NotasAula/notas-12_pre_processador.html) #ifdef / #ifndef + #else, que no Deluxe são usados para executar script diferentes dependendo do jogo, (GH2 roda um, GH80s roda outro, GH1 Redux...)
+Quanto ao if else, o DTA também tem o [pre-processador](https://www.inf.ufpr.br/cursos/ci067/Docs/NotasAula/notas-12_pre_processador.html) #ifdef / #ifndef + #else, que no Deluxe são usados para executar script diferentes dependendo do jogo, (GH2 roda um, GH80s roda outro, GH1 Redux...) **Isso raramente vai ser usado em ISO modificada, fora para testes**
 
 Tudo no DTA ou está coberto em:
 * {} -> Função a ser executada. os scripts da pasta ui, que controlam as telas do jogo, costumam ter mais esse tipo.
