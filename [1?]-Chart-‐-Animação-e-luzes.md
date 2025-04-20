@@ -4,9 +4,50 @@ O "jeito certo" seria usar o REAPER, mas o @FilipinDuMods criou um script que co
 
 Baixe em: https://github.com/naonemeu/mstogh2
 
+Também baixe o texto de eventos locais e globais do Moonscraper modificados para o GH2: https://github.com/naonemeu/gh2_tutorial/tree/main/files/moon
+
+(Faça o backup do texto original!)
+
+Veja em mais detalhes (em inglês): https://archives.somnolescent.net/web/mari_v3/games/gh2/tutorials/animation-reference/
+
 # Eventos locais
+Em vermelho / [W]
+
+Cada faixa tem os seus eventos locais separados
+
+Para todos os instrumentos
+* [play] - Faz tocar. **Coloque em todos os instrumentos, na hora que cada um começa**
+* [idle] - Para de tocar. 
+* [half_tempo] - Faz a animação ficar em 0.5x do BPM (Seções onde a música fica mais 'calma', mas não muda o BPM)
+* [normal_tempo] - Faz a animação ficar em 1x do BPM
+* [double_tempo] - Faz a animação ficar em 2x do BPM (Seções onde a música tem a bateria/ritmo fica mais rápido, mas não muda o BPM)
+
 ## Guitarra
+### Personagem
+* [wail_on] - Doidão
+* [wail_off]
+* [solo_on] - Fogo na mão
+* [solo_off]
+* [sync_wag] - ativa somente no modo co-op?
+* [sync_head_bang] - Axel Steel: headbang em 4 batidas completas
+
+### Fretmapping
+* [map HandMap_Default]
+* [map HandMap_Linear]
+* [map HandMap_NoChords]
+* [map HandMap_AllChords]
+* [map HandMap_DropD]
+* [map HandMap_DropD2]
+* [map HandMap_Solo]
+* [map StrumMap_Default]
+* [map StrumMap_punk]
+* [map StrumMap_softpick]
+ 
 ## Baixo
+* [StrumMap_Default] - Padrão
+* [map StrumMap_SlapBass] - Movimento de bass slap
+
+
 ## Bateria
 ## Vocal / Keys
 
