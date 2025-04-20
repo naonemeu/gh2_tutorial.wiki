@@ -1,15 +1,24 @@
 # Sobre
 Além do executável do GH2, o famoso "SLUS" que na verdade é um [ELF](https://pt.wikipedia.org/wiki/Executable_and_Linkable_Format), boa parte do funcionamento do GH2 depende de scripts chamados "DTA", que é o formato de script usado pela HMX.
 
+
+
+
 # DTA ou DTB?
 DTBs precisam de programas específicos para serem usados, e também são muito limitados na questão de editar o script, pois a interface é estruturado em arvores. Você vai encontrar muito [código assim](https://pt.wikipedia.org/wiki/%C3%81rvore_(estrutura_de_dados)) ao tentar editar direto em DTB
 
 DTAs são editados como texto e isso deixa muito mais intuitivo pra mexer, já que se parece mais com uma linguagem de programação (baseado em [Lisp](https://pt.wikipedia.org/wiki/Lisp)). É muito mais fácil encontrar onde tal texto é usado, como mudar sequencias de código do próprio jogo... Não é por tanto que os mods Deluxe fazem coisas que seriam muito entediantes e confusas se o programa usado fosse que nem o DTB Editor.
 
+
+
+
 # Sintaxe
 Em mais detalhes no [tutorial do marf](https://archives.somnolescent.net/web/mari_v3/games/gh2/tutorials/an-introduction-to-data-array/) (em inglês)
 
 Colocando aqui de cara: Precisa mexer muito pouco da parte "programável" do dta para fazer uma ISO modificada. Se quiser dar um destaque na sua ISO fazendo algo diferente nos scripts, vale a pena se aprofundar nisso!
+
+
+
 
 ## Básico
 O DTA é mais limitado comparado a uma linguagem de script completa, e para o GH2, é mais voltado para executar funções do executável, configurar e guardar dados de texto, nome da música, e condicionais (if, else...). **Não força indentação, então pode organizar do jeito que achar melhor.**
@@ -36,6 +45,9 @@ frutas[2] = "Maça"
 ```
 
 **Nota: O GH2 tem suporte a texto com acentuação e "ç", porem, é necessário converter o texto para ANSI antes!** 
+
+
+
 
 ## if / else
 O DTA suporta comparações de if ou if_else, comandos para fazer uma ou outra coisa dependendo do que você for pedir para ser comparado
@@ -65,8 +77,49 @@ Ou:
 
 Se a comparação for somente com "if", as partes "Com o que comparar" e "Se a condição não cumprir" não existem, e se a condição não cumprir, simplesmente não executa.
 
+
+
+
 ## #ifdef/ifndef
-O DTA também tem o [pre-processador](https://www.inf.ufpr.br/cursos/ci067/Docs/NotasAula/notas-12_pre_processador.html) #ifdef / #ifndef e #else, que no Deluxe são usados para executar script diferentes dependendo do jogo, (GH2 roda um, GH80s roda outro, GH1 Redux...) **Isso raramente vai ser usado em ISO modificada, fora para testes**
+O DTA também tem o [pre-processador](https://www.inf.ufpr.br/cursos/ci067/Docs/NotasAula/notas-12_pre_processador.html) #ifdef / #ifndef, #else e #endif, que no Deluxe são usados para executar script diferentes dependendo do jogo, (GH2 roda um, GH80s roda outro, GH1 Redux...) **Isso raramente vai ser usado em ISO modificada, fora para testes**
+
+### Exemplo:
+
+```
+#ifdef _SHIP
+{set $game80s FALSE}
+#endif
+#ifdef _ENCO
+{set $game80s TRUE}
+#endif
+#ifdef 8DBUG
+{set $game80s TRUE}
+#endif
+#ifdef GH1RX
+{set $egg2 TRUE}
+{set $gamegh1 TRUE}
+#endif
+#ifdef _ONYX
+{set $game80s FALSE}
+{set $nofail TRUE}
+#endif
+#ifndef _DRUM
+   #ifdef _ONYX
+   {set $focusmode TRUE}
+   #endif
+#endif
+#ifndef _ONYX
+{set $songtitle FALSE}
+#else
+{set $songtitle TRUE}
+#endif
+```
+
+### "Para que serve isso?"
+No GH2 PS2 deve ter sido usado somente para testes entre o GH2 Retail (_SHIP) e o Debug (_DBUG), mas no Rock Band, foi usado para que o mesmo DTA pudesse ser usado entre vários consoles ao mesmo tempo: "HX_XBOX, HX_PS3, HX_WII" (Coisas sobre Rock Band são fora do meu escopo)
+
+### "Onde que tem esse _SHIP?"
+Usando um [editor hexadecimal](https://mh-nexus.de/en/hxd/), essa identificação está localizada no endereço / offset **34E6C0**. No Deluxe foi modificado para fazer como se fosse jogos diferntes: "_ENCO, 8DBUG, GH1RX, _ONYX, _DRUM"
 
 # DTAs relevantes
 Os DTA que são relevantes para fazer um GH2 modificado se encontram na pasta "config" e "ui" do ARK extraído
