@@ -43,11 +43,13 @@ Baixe o "dtab-v1.2.1-windows-x64.zip".
 Programa complementar do Arkhelper, usado para converter scripts "dtb" para "dta" (texto!).
 
 
+
 ### Onyx
 https://github.com/mtolly/onyx/releases/tag/20240928
 
 Baixe o "onyx-20240928-windows-x64.exe".
 Para o GH2, serve para criar definições da música e converter para VGS.
+
 
 ### Arson-fmt
 https://github.com/hmxmilohax/arson/releases
@@ -55,21 +57,38 @@ https://github.com/hmxmilohax/arson/releases
 Baixe o "arson-fmt.exe"
 Serve para formatar melhor os arquivos DTA
 
+
 ### ImgBurn 2.5.0.0
 http://www.oldversion.com/windows/download/imgburn-2-5-0-0
 
 Essa versão em especifico, pois as novas tem um bug que impede de gerar ISOs formatadas pro PS2. 
+
 
 ### Moonscraper Chart Editor 
 https://github.com/FireFox2000000/Moonscraper-Chart-Editor
 
 Programa para fazer/editar charts, nesse tutorial vai ser usado para fazer animações e luzes do GH2
 
+
+### Audacity 2.4.2
+https://www.fosshub.com/Audacity-old.html?dwl=audacity-win-2.4.2.exe
+
+Use essa versão, não ta perdendo nada com a nova.
+
+
 ## Recomendados
 ### Notepad++
 https://notepad-plus-plus.org/
 
 Bom editor de texto para ser usado em edição de DTA (scripts) do jogo. Se nunca usou nada alem do bloco de notas, baixe. Caso use uma IDE, tipo o VS Code, também serve, mas não sei se tem config. de sintaxe de dta para o vs code.
+
+
+### REAPER
+https://www.reaper.fm/
+
+**Aviso: É um DAW, não foi criado para exclusivamente fazer charts!** No entanto, é o programa que a Harmonix oficialmente usa para criar as charts. Recomendado como visualizador de MIDIs.
+
+
 
 # Sobre programas antigos
 
@@ -81,7 +100,11 @@ Bom editor de texto para ser usado em edição de DTA (scripts) do jogo. Se nunc
 * Setlist Patcher - não é necessário porque o bug das nomes não aparecem quando se chega a 70 músicas foi corrigido	
 * Guitar Wizard - deve rodar cheio de problemas no GH2 deluxe, porque ele interage com os scripts do GH2. E no deluxe boa parte foi alterado.
 
-Já tem bastante tutorial de como usar esses ai, e caso por algum motivo precise usar esses programas antigo, você acha.
+Já tem bastante tutorial de como usar esses ai, e caso por algum motivo precise usar esses programas antigos, você acha.
+
+[Link dos programas](https://archives.somnolescent.net/web/mari_v3/games/gh2/tools/) se estiver se sentido nostálgico.
+
+...Mas não, nada de GHEX nesse tutorial.
 
 
 
