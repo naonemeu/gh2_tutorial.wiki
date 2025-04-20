@@ -15,7 +15,7 @@ Em vermelho / [W]
 
 Cada faixa tem os seus eventos locais separados
 
-Para todos os instrumentos
+## Para todos os instrumentos
 * [play] - Faz tocar. **Coloque em todos os instrumentos, na hora que cada um começa**
 * [idle] - Para de tocar. 
 * [half_tempo] - Faz a animação ficar em 0.5x do BPM (Seções onde a música fica mais 'calma', mas não muda o BPM)
@@ -47,8 +47,12 @@ Para todos os instrumentos
 * [StrumMap_Default] - Padrão
 * [map StrumMap_SlapBass] - Movimento de bass slap
 
-
 ## Bateria
+* [nobeat] - Toca somente a outra mão e hi-hat (manual)
+* [allbeat] - Toca o snare nas 4 batidas
+* [half_time] - Toca o snare somente a 3a batida
+* [double_time] - Toca o snare somente em 1/8 antes de cada batida 
+
 ## Vocal / Keys
 
 # Eventos globais
