@@ -31,10 +31,12 @@ e corrija os () / {}
 
 # GH2 - Geral
 ## Jogo não inicia (não aparece TLB Miss nem aviso de debug)
-Veja se não há nenhum 
+Veja se não há nenhum:
 
 * #include ou #merge apontando pra .dta que não existe
 * qualquer comando # (define,ifdef,ifndef,else,endif...) que não esteja tudo em minusculo
+
+Também veja se a ISO não foi gerada incompleta (ARK saiu errado e entre outros)
 
 # GH2 - Chart
 ## TLB Miss somente na venue 4 (RedOctane) ao 8 (Stonehenge), e trava quando aparece a fretboard
