@@ -12,7 +12,7 @@ Em mais detalhes no [tutorial do marf](https://archives.somnolescent.net/web/mar
 Colocando aqui de cara: Precisa mexer muito pouco da parte "programável" do dta para fazer uma ISO modificada. Se quiser dar um destaque na sua ISO fazendo algo diferente nos scripts, vale a pena se aprofundar nisso!
 
 ## Básico
-O DTA é mais limitado comparado a uma linguagem de script completa, e para o GH2, é mais voltado para executar funções do executável, configurar e guardar dados de texto, nome da música, e condicionais (if, else...)
+O DTA é mais limitado comparado a uma linguagem de script completa, e para o GH2, é mais voltado para executar funções do executável, configurar e guardar dados de texto, nome da música, e condicionais (if, else...). **Não força indentação, então pode organizar do jeito que achar melhor.**
 
 Tudo no DTA ou está coberto em:
 * {} -> Função a ser executada. os scripts da pasta ui, que controlam as telas do jogo, costumam ter mais esse tipo. \
@@ -38,8 +38,35 @@ frutas[2] = "Maça"
 **Nota: O GH2 tem suporte a texto com acentuação e "ç", porem, é necessário converter o texto para ANSI antes!** 
 
 ## if / else
+O DTA suporta comparações de if ou if_else, comandos para fazer uma ou outra coisa dependendo do que você for pedir para ser comparado
 
-Quanto ao if else, o DTA também tem o [pre-processador](https://www.inf.ufpr.br/cursos/ci067/Docs/NotasAula/notas-12_pre_processador.html) #ifdef / #ifndef + #else, que no Deluxe são usados para executar script diferentes dependendo do jogo, (GH2 roda um, GH80s roda outro, GH1 Redux...) **Isso raramente vai ser usado em ISO modificada, fora para testes**
+### Exemplo
+O código que faz mostrar o charter na tela do jogo:
+```
+               {if_else {!= "" {localize {sprint {gamecfg get_song} "_author"}}}
+                  {$this set_line  $prefix 3 {sprint $artist_text "\nAuthor: " {localize {sprint $song "_author"}}}} 
+                  {$this set_line $prefix 3 {sprint $artist_text "\nAuthor: Unknown"}}}
+```
+Interpreta-se como:
+```
+               {if_else {(se for diferente de) (nada) (O nome do charter em locale_author.dta)}
+                  {(Coloque o nome do artista e do charter achado em locale_author.dta)}
+                  {{(Coloque o nome do artista, e o nome do charter como "Unknown")}}}
+```
+Ou:
+
+|  |Caractere|Descrição|
+|:---:|:---:|:---:|
+|Tipo de comparação|!=|Se forem diferentes|
+|O que comparar|""|Texto vazio ou que não existe|
+|Com o que comparar|{sprint {gamecfg get_song} "_author"}}|Texto do nome de charter| 
+|Se a condição cumprir|{$this set_line  $prefix 3 {sprint $artist_text "\nAuthor: " {localize {sprint $song "_author"}}}}|Coloque o nome do artista e do charter achado em locale_author.dta|
+|Se a condição NÃO cumprir|{$this set_line $prefix 3 {sprint $artist_text "\nAuthor: Unknown"}}|Coloque o nome do artista, e o nome do charter como "Unknown"|
+
+Se a comparação for somente com "if", as partes "Com o que comparar" e "Se a condição não cumprir" não existem, e se a condição não cumprir, simplesmente não executa.
+
+## #ifdef/ifndef
+O DTA também tem o [pre-processador](https://www.inf.ufpr.br/cursos/ci067/Docs/NotasAula/notas-12_pre_processador.html) #ifdef / #ifndef e #else, que no Deluxe são usados para executar script diferentes dependendo do jogo, (GH2 roda um, GH80s roda outro, GH1 Redux...) **Isso raramente vai ser usado em ISO modificada, fora para testes**
 
 # DTAs relevantes
 Os DTA que são relevantes para fazer um GH2 modificado se encontram na pasta "config" e "ui" do ARK extraído
