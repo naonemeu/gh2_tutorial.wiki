@@ -1,6 +1,9 @@
+# !!!EM PROGRESSO [WIP]!!!
+
 # Arkhelper
 ## Não compila
 Isso costuma ser parenteses () / {} que não foi fechado certo
+
 
 ```
 [20:22:36 INF] Using log level Information
@@ -27,9 +30,16 @@ Olhe qual arquivo está na linha:
 e corrija os () / {} 
 
 # GH2
-## Trava / TLB Miss somente na venue 4 ao 8
+## TLB Miss somente na venue 4 ao 8, e trava quando aparece a fretboard
 Verifique se na guitarra não há eventos locais se ativando mais do que uma vez, exemplo:
 
 solo_on -> wail_on -> wail_off -> solo_on (trava! não teve solo_off antes do segundo solo_on)
 
 solo_on -> wail_on -> wail_off -> solo_off -> solo_on (não trava)
+
+## Jogo não inicia (não aparece TLB Miss nem aviso de debug)
+
+Veja se não há nenhum 
+
+* #include ou #merge apontando pra .dta que não existe
+* qualquer comando # (define,ifdef,ifndef,else,endif...) que não esteja tudo em minusculo
