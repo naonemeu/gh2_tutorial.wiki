@@ -9,13 +9,19 @@ DTAs são editados como texto e isso deixa muito mais intuitivo pra mexer, já q
 # Sintaxe
 Em mais detalhes no [tutorial do marf](https://archives.somnolescent.net/web/mari_v3/games/gh2/tutorials/an-introduction-to-data-array/) (em inglês)
 
-No básico, o DTA é mais limitado comparado a uma linguagem de script completa, e para o GH2, é mais voltado para executar funções do executavel, configurar e guardar dados, e condicionais (if, else...)
+Colocando aqui de cara: Precisa mexer muito pouco da parte "programável" do dta para fazer uma ISO modificada. Se quiser dar um destaque na sua ISO fazendo algo diferente nos scripts, vale a pena se aprofundar nisso!
 
-Quanto ao if else, o DTA também tem o [pre-processador](https://www.inf.ufpr.br/cursos/ci067/Docs/NotasAula/notas-12_pre_processador.html) #ifdef / #ifndef + #else, que no Deluxe são usados para executar script diferentes dependendo do jogo, (GH2 roda um, GH80s roda outro, GH1 Redux...) **Isso raramente vai ser usado em ISO modificada, fora para testes**
+## Básico
+O DTA é mais limitado comparado a uma linguagem de script completa, e para o GH2, é mais voltado para executar funções do executável, configurar e guardar dados de texto, nome da música, e condicionais (if, else...)
 
 Tudo no DTA ou está coberto em:
-* {} -> Função a ser executada. os scripts da pasta ui, que controlam as telas do jogo, costumam ter mais esse tipo.
-* () -> Vetor. É usado em tudo também, mas na pasta config, todos(?) os scripts contem somente esse tipo, já que servem para definir dados
+* {} -> Função a ser executada. os scripts da pasta ui, que controlam as telas do jogo, costumam ter mais esse tipo. \
+Exemplo: ```{$this disable main_multiplayer.btn}``` "Desative o botão do multiplayer"
+
+* () -> Vetor. É usado em tudo também, mas na pasta config, todos(?) os scripts contem somente esse tipo, já que servem para definir dados e texto. \
+Exemplo: ```(money (name "1406")...)``` "O nome interno da música é 'money', e no jogo deve mostrar '1406'"
+
+### Exemplo
 
 Uma linha de DTA escrita dessa forma:
 
@@ -23,15 +29,17 @@ Uma linha de DTA escrita dessa forma:
 
 É o equivalente a:
 ```
-int fruits[3];
-fruits[0] = "Batata"
-fruits[1] = "Pera"
-fruits[2] = "Maça"
+var frutas = new Array ();
+frutas[0] = "Batata"
+frutas[1] = "Pera"
+frutas[2] = "Maça"
 ```
 
 **Nota: O GH2 tem suporte a texto com acentuação e "ç", porem, é necessário converter o texto para ANSI antes!** 
 
-Nos próximos tópicos vai ter alguns tutoriais de como mexer melhor em DTA, que talvez clareie o entedimento
+## if / else
+
+Quanto ao if else, o DTA também tem o [pre-processador](https://www.inf.ufpr.br/cursos/ci067/Docs/NotasAula/notas-12_pre_processador.html) #ifdef / #ifndef + #else, que no Deluxe são usados para executar script diferentes dependendo do jogo, (GH2 roda um, GH80s roda outro, GH1 Redux...) **Isso raramente vai ser usado em ISO modificada, fora para testes**
 
 # DTAs relevantes
 Os DTA que são relevantes para fazer um GH2 modificado se encontram na pasta "config" e "ui" do ARK extraído
