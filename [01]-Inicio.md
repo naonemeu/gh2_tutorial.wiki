@@ -60,6 +60,11 @@ http://www.oldversion.com/windows/download/imgburn-2-5-0-0
 
 Essa versão em especifico, pois as novas tem um bug que impede de gerar ISOs formatadas pro PS2. 
 
+### Moonscraper Chart Editor 
+https://github.com/FireFox2000000/Moonscraper-Chart-Editor
+
+Programa para fazer/editar charts, nesse tutorial vai ser usado para fazer animações e luzes do GH2
+
 ## Recomendados
 ### Notepad++
 https://notepad-plus-plus.org/
