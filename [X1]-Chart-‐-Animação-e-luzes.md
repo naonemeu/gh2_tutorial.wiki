@@ -1,16 +1,23 @@
 # !!! EM PROGRESSO [WIP] !!!
 
-O "jeito certo" seria usar o REAPER, mas o @FilipinDuMods criou um script que converte esses eventos direto do Moonscraper, e eu modifiquei para que desse pra converter direto de chart, usando o chart2mid do EOF.
+Veja em mais detalhes (em inglês): https://archives.somnolescent.net/web/mari_v3/games/gh2/tutorials/animation-reference/
+
+# Arquivos
+
+## mstogh2
+O "jeito certo" seria usar o REAPER, mas o @FilipinDuMods criou um script que converte esses eventos direto do Moonscraper, e eu modifiquei para que desse pra converter direto de .chart, usando o chart2mid do EOF.
 
 Baixe em: https://github.com/naonemeu/mstogh2
 
+## Moonscraper
 Também baixe o texto de eventos locais e globais do Moonscraper modificados para o GH2: https://github.com/naonemeu/gh2_tutorial/tree/main/files/moon
 
 (Faça o backup do texto original!)
 
-Veja em mais detalhes (em inglês): https://archives.somnolescent.net/web/mari_v3/games/gh2/tutorials/animation-reference/
+
 
 # Eventos locais
+![](https://raw.githubusercontent.com/FireFox2000000/Moonscraper-Chart-Editor/refs/heads/master/Moonscraper%20Chart%20Editor/Assets/Art/UI/Tool%20Icons/if_Flag_32476.png)
 Em vermelho / [W]
 
 Cada faixa tem os seus eventos locais separados
@@ -56,6 +63,8 @@ Cada faixa tem os seus eventos locais separados
 ## Vocal / Keys
 
 # Eventos globais
+![](https://raw.githubusercontent.com/FireFox2000000/Moonscraper-Chart-Editor/refs/heads/master/Moonscraper%20Chart%20Editor/Assets/Art/UI/Tool%20Icons/if_Flag_32476_2.png)
+Em azul/ [E]
 
 # Keyframes
 
