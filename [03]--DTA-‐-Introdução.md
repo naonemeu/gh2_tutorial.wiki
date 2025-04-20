@@ -80,6 +80,7 @@ Se a comparação for somente com "if", as partes "Com o que comparar" e "Se a c
 
 
 
+
 ## #ifdef/ifndef
 O DTA também tem o [pre-processador](https://www.inf.ufpr.br/cursos/ci067/Docs/NotasAula/notas-12_pre_processador.html) #ifdef / #ifndef, #else e #endif, que no Deluxe são usados para executar script diferentes dependendo do jogo, (GH2 roda um, GH80s roda outro, GH1 Redux...) **Isso raramente vai ser usado em ISO modificada, fora para testes**
 
@@ -120,6 +121,38 @@ No GH2 PS2 deve ter sido usado somente para testes entre o GH2 Retail (_SHIP) e 
 
 ### "Onde que tem esse _SHIP?"
 Usando um [editor hexadecimal](https://mh-nexus.de/en/hxd/), essa identificação está localizada no endereço / offset **34E6C0**. No Deluxe foi modificado para fazer como se fosse jogos diferntes: "_ENCO, 8DBUG, GH1RX, _ONYX, _DRUM"
+
+
+
+## Variáveis
+Não precisam ser inicializadas antes (e acho que nem tem como), e são diretamente definidas colocando um valor, por exemplo, no cheat do "unlock all":
+```
+      {$this disable main_career.btn}
+      {set $cheat_enabled_unlock_all 1} ;seta a var cheat_enabled_unlock_all com valor de 1
+      {campaign set_all_access 1}
+      {set $disable_save 1} ;mesma coisa
+      {set $disable_career 1} ;mesma coisa
+``` 
+Podem ser usados para configurar inteiros (1,2,3...), floats (1.5) e booleanos (TRUE/FALSE)
+Também podem ser usados para comparações de if/else
+
+### $this
+Disclaimer: Shoutouts to Deepseek, não sei se isso ta 100% certo.
+
+É uma variável especial usado para se referir ao objeto principal, geralmente os painéis do jogo.
+
+Exemplo:
+```
+{new GHPanel
+   mtv_overlay_panel
+   (file mtv_overlay.milo)
+...
+            {$this set_line $prefix 1 $song_text} ;igual a "mtv_overlay_panel set_line $prefix 1 $song_text"
+            {$this set_line $prefix 2 $song_caption} ;igual a "mtv_overlay_panel set_line $prefix 2 $song_caption"
+```
+Dentro de "mtv_overlay_panel", this sempre vai se referir a esse painel.
+
+
 
 # DTAs relevantes
 Os DTA que são relevantes para fazer um GH2 modificado se encontram na pasta "config" e "ui" do ARK extraído
