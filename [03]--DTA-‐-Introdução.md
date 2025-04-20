@@ -152,6 +152,30 @@ Exemplo:
 ```
 Dentro de "mtv_overlay_panel", this sempre vai se referir a esse painel.
 
+## Comandos
+### Botão
+```
+{$this disable main_career.btn} ;Desativa um botão
+{part2.btn set_state kDisabled} ;Outra forma desativar botão - encontrado na tela de guitarra/baixo
+{part2.btn set_showing FALSE} ;Esconder um botão 
+```
+### Controle de telas
+```
+;Voltar
+   (BUTTON_DOWN_MSG
+      {if {== $button kPad_Tri}
+         {$this backwards_anim}
+         {synth play_sequence button_back.cue}
+         {ui goto_screen main_screen} ;Mude aqui
+      }
+      kDataUnhandled
+   )
+
+;Continuar
+   (SELECT_START_MSG {ui goto_screen qp_selpart_screen} kDataUnhandled)
+```
+
+
 
 
 # DTAs relevantes
