@@ -91,6 +91,8 @@ Isso vai fazer o jogo rodar com o executável de debug, mostrando onde que está
 
 "Tem um jeito automático de gerar ISO?" Sim, mas será explicado depois
 
+Primeiro, Delete os arquivos dentro da pasta "VIDEOS"
+
 Abra o ImgBurn, e selecione a opção de gerar uma imagem com base em pasta:
 
 ![](https://raw.githubusercontent.com/naonemeu/gh2_tutorial/refs/heads/main/img/colocando/img03_imgburn_4.jpg)
@@ -99,7 +101,11 @@ Coloque o que está **dentro** da pasta ISO para a janela, e preencha o publishe
 
 ![](https://raw.githubusercontent.com/naonemeu/gh2_tutorial/refs/heads/main/img/colocando/img04_imgburn_build.jpg)
 
-Coloque o local para salvar a ISO (exemplo: D:\gh2tuto\test.iso) e clique OK para tudo
+Coloque o local para salvar a ISO (exemplo: D:\gh2tuto\test.iso) 
+
+Va em File > Save Project, e salve na pasta do gh2tuto, com um nome por exemplo: "GH2.IBB" (Será usado depois)
+
+e clique OK para tudo
 
 Teste no PCSX2 e olhe com atenção no console para qualquer "TLB MISS" - isso significa que o jogo não vai rodar no PS2 real.
 
