@@ -89,6 +89,12 @@ https://www.reaper.fm/
 **Aviso: É um DAW, não foi criado para exclusivamente fazer charts!** No entanto, é o programa que a Harmonix oficialmente usa para criar as charts. Recomendado como visualizador de MIDIs.
 
 
+### PCSX2
+https://pcsx2.net/
+
+Você pode fazer que nem 2007 e gastar um DVD pra nem saber se vai funcionar ...ou testar no emulador antes.
+
+
 
 # Sobre programas antigos
 
