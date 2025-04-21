@@ -17,6 +17,8 @@ Veja a documentação do [SuperFreq](https://github.com/PikminGuts92/Mackiloha/t
 
 O MiloExplorer pode ser útil para visualizar as imagens dentro da textura, porem, não use para trocar as texturas usando esse programa.
 
+**O MiloExplorer NÃO suporta imagens com transparência!**
+
 (e alô danielmbp, quando que você vai liberar o GH Brasil?)
 
 # Extraindo um .milo
