@@ -185,6 +185,7 @@ Para:
 
 ```      {{game get_player_config 0} set_difficulty kDifficultyMedium}```
 
-# game.dta
-## Usar uma fonte menor para a linha de charter
+## game.dta
+### Usar uma fonte menor para a linha de charter
+### Fazer o baterista "explodir"
 Em breve.
