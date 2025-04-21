@@ -7,6 +7,7 @@ O texto é voltado para uma modificação para criar uma setlist de carreira - q
 Sobre tutorial em vídeo: Eu não tenho o ambiente certo para gravar e editar um vídeo. No entanto, esse tutorial é para uso livre para quem quiser usar como roteiro (isso depois que eu tiver escrito mais partes...)
 
 ## Charts?
+Antes, para quem não sabe o que é chart: São as notas que acompanham a música, similar a uma tablatura. O que a maioria se refere a "Música de Guitar Hero", eu sempre vou usar a palavra "chart" aqui.
 
 **Esse tutorial não vai conter partes sobre charting no geral. Isso precisaria de um tutorial separado.** 
 
