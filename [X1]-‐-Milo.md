@@ -1,6 +1,10 @@
 ...hax. ~~haha, entendeu?~~
 
+# Faça um backup!
+**Antes de começar a editar, faça um backup dos arquivos .milo!**
+
 # Arquivos .milo
+
 É um formato de "pacote" que guarda elementos gráficos e do menu, como imagens (bmp_ps2?) e botões (chk/btn)
 
 As imagens podem ser editadas respeitando os limites do GH2: PNG, 8bpp e transparência.
@@ -20,7 +24,7 @@ Para extrair um milo, use o superfreq, que vem junto com zip do arkhelper.
 
 Por exemplo, para extrair o milo do menu:
 
-```"ark/superfreq" milo2dir -t -p ps2 D:\gh2tuto\ext\ui\gen\main.milo_ps2 D:\gh2tuto\ext\ui\gen\main```
+```"ark/superfreq" milo2dir -t -p ps2 -r gh2 D:\gh2tuto\ext\ui\gen\main.milo_ps2 D:\gh2tuto\ext\ui\gen\main```
 
 O local do arquivo e a pasta podem ser colocados simplesmente arrastando pra janela do cmd
 
@@ -60,3 +64,12 @@ D:\gh2tuto>"ark/superfreq" milo2dir -t -p ps2 D:\gh2tuto\ext\ui\gen\main.milo_ps
 
 D:\gh2tuto>
 ```
+
+# Editando a pasta
+Se estiver editando botões, não se esqueça de deletar arquivos .bak gerados pelo editor de hex. O GH2 sempre carrega esses arquivos, independente da sua extensão.
+
+# Gerando um .milo
+
+Faça o contrário, porem tire o comando ```-t``` pois as texturas são sempre convertidos de volta.
+
+```"ark/superfreq" dir2milo -p ps2 -r gh2 D:\gh2tuto\ext\ui\gen\main D:\gh2tuto\ext\ui\gen\main.milo_ps2```
