@@ -66,6 +66,10 @@ D:\gh2tuto>
 ```
 
 # Editando a pasta
+# Imagens
+Imagens como a do menu principal são "espichadas" e tem uma proporção quadrada, ao invés de serem 4:3. Tenha isso em consideração quando for editar.
+
+# Botões
 Se estiver editando botões, não se esqueça de deletar arquivos .bak gerados pelo editor de hex. O GH2 sempre carrega esses arquivos, independente da sua extensão.
 
 # Gerando um .milo
