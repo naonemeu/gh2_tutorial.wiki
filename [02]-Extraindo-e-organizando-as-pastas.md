@@ -23,6 +23,7 @@ Explicação (mais ou menos) abaixo:
 
 Para rodar o arkhelper, digite "ark/arkhelper.exe" (para abrir a ajuda)
 
+**Nota: Muitos programas de linha de comando / cmd funcionam dessa forma, e vem com quais comandos podem ser usados. Jogue o texto no tradutor se não entender.**
 ```
 D:\gh2tuto>"ark/arkhelper.exe"
 arkhelper 1.3.2
