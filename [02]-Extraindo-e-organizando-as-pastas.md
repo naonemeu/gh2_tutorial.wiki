@@ -75,8 +75,8 @@ ERROR(S):
 
 O comando para extrair o ARK do GH2 é:
 
-``` "ark/arkhelper.exe" ark2dir -s -a "ISO\GEN\MAIN.HDR" "ext" ```
-Primeira pasta (ISO\GEN\MAIN.HDR) - Local do HDR, arquivo que acompanha o ARK
+``` "ark/arkhelper.exe" ark2dir -s -a "ISO\GEN\MAIN.HDR" "ext" ``` \
+Primeira pasta (ISO\GEN\MAIN.HDR) - Local do HDR, arquivo que acompanha o ARK \
 Segunda pasta (ext) - Aonde extrair
 
 Se tiver feito certo, vai aparecer isso no fim, **com arquivos com extensão .dta!**:
