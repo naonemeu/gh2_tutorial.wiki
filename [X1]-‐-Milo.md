@@ -7,6 +7,8 @@ As imagens podem ser editadas respeitando os limites do GH2: PNG, 8bpp e transpa
 
 Os botões no entanto, só podem ser editados direto no binário na base do "FAFO", usando um editor hex.
 
+Veja a documentação do [SuperFreq](https://github.com/PikminGuts92/Mackiloha/tree/master/Src/Apps/SuperFreq) e [MiloEditor](https://github.com/ihatecompvir/MiloEditor) se quiser entender mais a fundo sobre esse formato.
+
 ## Aviso: MiloExplorer
 
 O MiloExplorer pode ser útil para visualizar as imagens dentro da textura, porem, não use para trocar as texturas usando esse programa.
@@ -22,6 +24,7 @@ Por exemplo, para extrair o milo do menu:
 
 O local do arquivo e a pasta podem ser colocados simplesmente arrastando pra janela do cmd
 
+Comandos do superfreq:
 ```
 D:\gh2tuto>"ark/superfreq" milo2dir
 superfreq 1.3.2
