@@ -148,7 +148,7 @@ E coloque depois de ```{set $rbdrum FALSE}```
 
 Na ISO final, use "bootup_load" como primeira tela, mas para fins de testes, considere pular essa tela.
 
-## game.dta
+## main.dta
 
 Em:
 ```
@@ -184,3 +184,7 @@ Caso queira reverter para o que o Médio seja a dificuldade padrão, mude:
 Para:
 
 ```      {{game get_player_config 0} set_difficulty kDifficultyMedium}```
+
+# game.dta
+## Usar uma fonte menor para a linha de charter
+Em breve.
