@@ -61,7 +61,7 @@ Ou:
 |Se a condição cumprir|{$this set_line  $prefix 3 {sprint $artist_text "\nAuthor: " {localize {sprint $song "_author"}}}}|Coloque o nome do artista e do charter achado em locale_author.dta|
 |Se a condição NÃO cumprir|{$this set_line $prefix 3 {sprint $artist_text "\nAuthor: Unknown"}}|Coloque o nome do artista, e o nome do charter como "Unknown"|
 
-Se a comparação for somente com "if", as partes "Com o que comparar" e "Se a condição não cumprir" não existem, e se a condição não cumprir, simplesmente não executa.
+Se a comparação for somente com "if", a parte "Se a condição não cumprir" não existe, e se a condição não cumprir, simplesmente não executa.
 
 
 
