@@ -163,11 +163,18 @@ Dentro de "mtv_overlay_panel", this sempre vai se referir a esse painel.
       {if {== $button kPad_Tri}
          {$this backwards_anim}
          {synth play_sequence button_back.cue}
-         {ui goto_screen main_screen} ;Mude aqui
+         {ui goto_screen main_screen} ;Controle de telas
       }
       kDataUnhandled
    )
 
 ;Continuar
-   (SELECT_START_MSG {ui goto_screen qp_selpart_screen} kDataUnhandled)
+   (SELECT_START_MSG {ui goto_screen qp_selpart_screen} kDataUnhandled) ;Controle de telas
 ```
+
+### Concatenar texto
+```{sprint $artist_text "\nAuthor: " {localize {sprint $song "_author"}}}```
+
+```sprint``` faz o jogo gerar um único texto com misutra de variáveis e textos próprios 
+
+```localize``` faz o jogo buscar nos vários locale.dta se existe um texto correspondente a variável.
