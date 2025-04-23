@@ -42,7 +42,7 @@ set isolocal="D:/gh2tuto/test.iso"
 O resto mude se você mudou nome de algo.
 
 # Executável de debug
-"Para que isso serve?" É útil para testar modificações de script no GH2, pois caso trave, mostra qual é o problema.
+"Para que isso serve?" É útil para testar modificações de script no GH2, pois caso trave, mostra qual é o problema. O emulador só tem a capacidade de mostrar erros a nível de endereços do arquivo binário, o que não ajuda muito. 
 
 Exemplo de uma tela de erro do GH2 Debug:
 ![](https://raw.githubusercontent.com/naonemeu/gh2_tutorial/refs/heads/main/img/iso/img01_debug.png)
