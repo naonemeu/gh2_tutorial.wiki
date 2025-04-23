@@ -42,7 +42,20 @@ set isolocal="D:/gh2tuto/test.iso"
 O resto mude se você mudou nome de algo.
 
 # Executável de debug
-Para que isso serve? É útil para testar modificações de script no GH2, pois caso trave, mostra qual é o problema.
+"Para que isso serve?" É útil para testar modificações de script no GH2, pois caso trave, mostra qual é o problema.
 
 Exemplo de uma tela de erro do GH2 Debug:
 ![](https://raw.githubusercontent.com/naonemeu/gh2_tutorial/refs/heads/main/img/iso/img01_debug.png)
+
+Para usar o debug, abra o SYSTEM.CNF e troque a primeira linha
+```
+BOOT2 = cdrom0:\GHCE_000.02;1
+VER = 1.00
+VMODE = NTSC
+```
+Para:
+```
+BOOT2 = cdrom0:\GH2DEBUG.ELF;1
+VER = 1.00
+VMODE = NTSC
+```
