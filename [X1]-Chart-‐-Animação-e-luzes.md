@@ -31,10 +31,10 @@ Cada faixa tem os seus eventos locais separados
 
 ## Guitarra
 ### Personagem
-* [wail_on] - Doidão
-* [wail_off]
-* [solo_on] - Fogo na mão
-* [solo_off]
+* [wail_on] - Mostra algumas animações extras do guitarrista.
+* [wail_off] - **Não esqueça de desativar!**
+* [solo_on] - Efeito de fogo na mão (quando com multiplicador em 4x)
+* [solo_off] - **Não esqueça de desativar!**
 * [sync_wag] - ativa somente no modo co-op?
 * [sync_head_bang] - Axel Steel: headbang em 4 batidas completas
 
@@ -68,10 +68,37 @@ Para esses três eventos: [half_tempo] [normal_tempo] [double_tempo]
 Coloque o primeiro deles, por exemplo, [double_tempo], **1/8 depois da onde querer**, e o próximo, para voltar ao normal, [normal_tempo],  **também 1/8 depois da onde querer** 
 
 ## Vocal / Keys
+O movimento da boca do vocalista só pode ser controlado por um arquivo .voc, e a única forma de gerar um desses, que ainda é mais ou menos, é tendo uma chart de vocals no formato de RB3 e passando pelo Onyx.
+
+Fora isso, os eventos [play] e [idle] disfarçam a falta do movimento da boca.
 
 # Eventos globais
 ![](https://raw.githubusercontent.com/FireFox2000000/Moonscraper-Chart-Editor/refs/heads/master/Moonscraper%20Chart%20Editor/Assets/Art/UI/Tool%20Icons/if_Flag_32476_2.png)
 Em azul/ [E]
+
+* phrase_start
+* phrase_end
+* verse
+* chorus
+* solo
+* music_start
+* lighting ()
+* lighting (color1)
+* lighting (color2)
+* lighting (flare)
+* lighting (strobe)
+* lighting (sweep)
+* lighting (chase)
+* lighting (blackout)
+* band_jump
+* half_tempo
+* normal_tempo
+* double_tempo
+* crowd_lighters_slow
+* crowd_lighters_fast
+* crowd_half_tempo
+* crowd_double_tempo
+* crowd_normal_tempo
 
 # Keyframes
 
