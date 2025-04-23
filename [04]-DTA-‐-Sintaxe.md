@@ -110,6 +110,17 @@ Usando um [editor hexadecimal](https://mh-nexus.de/en/hxd/), essa identificaçã
 
 
 
+## #include/merge
+Serve para incluir o conteúdo de outro dta "chamando" o arquivo, ao invés de copiar o bloco inteiro. Um dos principais .dta do jogo é o ```ui/init.dta```, e com vários #include de diferentes.dta, o jogo enxerga o init.dta como um dta gigante.
+
+A diferença entre include e merge, exemplo:
+### include
+Se você usar ```#include main.dta``` no init.dta e ambos tiverem uma linha assim: ```(texto_1 [texto aqui])```, **a que está no #include tem prioridade e substitui o do init.dta**
+
+### merge
+Se você usar ```#merge main.dta``` no init.dta e ambos tiverem uma linha assim: ```(texto_1 [texto aqui])```, **a que está no init.dta tem prioridade, e não é substituido**
+
+
 ## Variáveis
 Não precisam ser inicializadas antes (e acho que nem tem como), e são diretamente definidas colocando um valor, por exemplo, no cheat do "unlock all":
 ```
@@ -125,7 +136,7 @@ Também podem ser usados para comparações de if/else
 ### $this
 Disclaimer: Shoutouts to Deepseek, não sei se isso ta 100% certo.
 
-É uma variável especial usado para se referir ao objeto principal, geralmente os painéis do jogo.
+É uma variável especial usado para se referir ao objeto principal, geralmente os painéis do jogo. Usado bastante nos dta da pasta ui.
 
 Exemplo:
 ```
