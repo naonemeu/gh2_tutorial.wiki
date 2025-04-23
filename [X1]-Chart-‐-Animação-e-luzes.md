@@ -55,11 +55,17 @@ Cada faixa tem os seus eventos locais separados
 * [map StrumMap_SlapBass] - Movimento de bass slap
 
 ## Bateria
+### Kick / Cymbal
+O controle da bateria é limitado no GH2, visto que foi feito mais pra ser como um personagem de fundo. Por nota, é possível controlar o cymbal (nota verde) e o kick (kick note). **Não há controle dos movimentos equivalentes a nota amarelo e azul, você só consegue fazer ele tocar (com [play]), ou parar esse movimento (com [idle]).**
+
+### Snare
+Para o snare (vermelho), o movimento é controlado por eventos:
 * [nobeat] - Toca somente a outra mão e hi-hat (manual)
 * [allbeat] - Toca o snare nas 4 batidas
 * [half_time] - Toca o snare somente a 3a batida
 * [double_time] - Toca o snare somente em 1/8 antes de cada batida 
 
+### idle e half/normal/double_tempo
 Alguns dos eventos gerais funcionam diferente na bateria, por causa de animações para mudar entre os modos:
 * [idle] - Demora 1/8 de batida para acontecer. **Coloque isso 1/4 depois da onde querer** 
 
