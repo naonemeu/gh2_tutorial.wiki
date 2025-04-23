@@ -60,10 +60,13 @@ O controle da bateria é limitado no GH2, visto que foi feito mais pra ser como 
 
 ### Snare
 Para o snare (vermelho), o movimento é controlado por eventos:
-* [nobeat] - Toca somente a outra mão e hi-hat (manual)
-* [allbeat] - Toca o snare nas 4 batidas
-* [half_time] - Toca o snare somente a 3a batida
-* [double_time] - Toca o snare somente em 1/8 antes de cada batida 
+* [play] - Toca na 2a e 4a batida, padrão em muita música.
+* [nobeat] - Para de tocar o snare, mas o kick e cymbal ainda funcionam.
+* [allbeat] - Toca o snare nas 4 batidas.
+* [half_time] - Toca o snare somente a 3a batida.
+* [double_time] - Toca o snare somente em 1/8 antes de cada batida.
+
+Você pode combinar esses eventos para tocar batidas mais complexas, o que é necessário caso queira pelo menos ter esse movimento acompanhando a música de forma certa. Por exmplo, [allbeat] + [double_time] para fazer tocar notas de 8a constantemente, ou [nobeat] + [double_time] para tocar um ritmo 6/8.
 
 ### idle e half/normal/double_tempo
 Alguns dos eventos gerais funcionam diferente na bateria, por causa de animações para mudar entre os modos:
