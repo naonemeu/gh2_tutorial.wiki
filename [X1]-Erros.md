@@ -47,6 +47,11 @@ solo_on -> wail_on -> wail_off -> solo_on (trava! não teve solo_off antes do se
 solo_on -> wail_on -> wail_off -> solo_off -> solo_on (não trava)
 
 ## "End event" < 0.0f ou "You Rock" no começo da música
-
 Você esqueceu de colocar o evento global (Azul / [E]) "end" na chart
+
+## O jogo trava no "more stats" ou ao tentar entrar no treino
+Sua chart tem sections que começam com um número. Sections podem ser tipo: "verse_1", "chorus_1" ou até "v1" e "c1", mas não "1c", pois o GH2 interpreta isso como outra coisa e trava. Renomeie essas sections.
+
+
+
 
