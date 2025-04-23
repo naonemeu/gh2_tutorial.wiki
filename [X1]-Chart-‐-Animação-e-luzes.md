@@ -60,12 +60,12 @@ Cada faixa tem os seus eventos locais separados
 * [half_time] - Toca o snare somente a 3a batida
 * [double_time] - Toca o snare somente em 1/8 antes de cada batida 
 
-Alguns dos eventos gerais funcionam diferente na bateria:
+Alguns dos eventos gerais funcionam diferente na bateria, por causa de animações para mudar entre os modos:
 * [idle] - Demora 1/8 de batida para acontecer. **Coloque isso 1/4 depois da onde querer** 
 
 Para esses três eventos: [half_tempo] [normal_tempo] [double_tempo]
 
-Coloque o primeiro deles, por exemplo, [double_tempo], no lugar onde quer que aconteça, e o próximo, para voltar ao normal, [normal_tempo],  **1/8 depois da onde querer** 
+Coloque o primeiro deles, por exemplo, [double_tempo], **1/8 depois da onde querer**, e o próximo, para voltar ao normal, [normal_tempo],  **também 1/8 depois da onde querer** 
 
 ## Vocal / Keys
 
