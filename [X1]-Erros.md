@@ -52,6 +52,9 @@ Você esqueceu de colocar o evento global (Azul / [E]) "end" na chart
 ## O jogo trava no "more stats" ou ao tentar entrar no treino
 Sua chart tem sections que começam com um número. Sections podem ser tipo: "verse_1", "chorus_1" ou até "v1" e "c1", mas não "1c", pois o GH2 interpreta isso como outra coisa e trava. Renomeie essas sections.
 
+## "time sig denominator not equal 4" (esqueci nome do erro)
+O GH2 debug trava ao tentar jogar um chart que o denominador do compasso tiver uma parte que não seja x/4, tipo 6/8. Apesar do GH2 normal não travar, lembre-se que o GH2 não suporta charts com compassos complexos.
+
 
 
 
