@@ -95,6 +95,8 @@ https://pcsx2.net/
 
 Você pode fazer que nem 2007 e gastar um DVD pra nem saber se vai funcionar ...ou testar no emulador antes.
 
+**Não vou incluir como configurar o PCSX2 aqui, em outros lugares tem bastante tutorial disso.**
+
 
 
 # Sobre programas antigos
