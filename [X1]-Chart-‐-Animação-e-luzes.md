@@ -112,6 +112,7 @@ Em azul/ [E]
 * double_tempo
 * crowd_lighters_slow
 * crowd_lighters_fast
+* crowd_lighters_off
 * crowd_half_tempo
 * crowd_double_tempo
 * crowd_normal_tempo
@@ -139,7 +140,9 @@ Usando o mstogh2, podem ser controlados na faixa Expert Keys no Moonscraper, com
 
 Ou direto no MIDI: Canal TRIGGERS, nota 52
 
-# Guitarra: Fretmapping gambiarra
-Em breve(tm)
+# Guitarra: Fretmapping
+Direto no MIDI: Canal PART GUITAR, nota 40 a 59.
+
+Método gambiarra em breve(tm)
 
 # Bateria: animação
