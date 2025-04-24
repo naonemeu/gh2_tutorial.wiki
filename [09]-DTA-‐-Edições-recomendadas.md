@@ -1,3 +1,6 @@
+| Aviso: Página incompleta.|
+|:---:|
+
 # config
 ## mc.dta - Memory Card
 Delete ou comentes essas linhas:
