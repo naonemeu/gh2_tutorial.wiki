@@ -25,7 +25,7 @@ O MiloExplorer pode ser útil para visualizar as imagens dentro da textura, pore
 
 **O MiloExplorer NÃO suporta imagens com transparência!**
 
-(e alô danielmbp, quando que você vai liberar o GH Brasil?)
+(e alô danielmbp, quando que você vai liberar o [GH Brasil](https://www.youtube.com/watch?v=9pRdZjiU5ps)?)
 
 # Extraindo um .milo
 Para extrair um milo, use o superfreq, que vem junto com zip do arkhelper.
