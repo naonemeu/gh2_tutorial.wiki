@@ -1,7 +1,9 @@
 # Sintaxe
 Em mais detalhes no [tutorial do marf](https://archives.somnolescent.net/web/mari_v3/games/gh2/tutorials/an-introduction-to-data-array/) (em inglês)
 
-Colocando aqui de cara: Precisa mexer muito pouco da parte "programável" do dta para fazer uma ISO modificada. Se quiser dar um destaque na sua ISO fazendo algo diferente nos scripts, vale a pena se aprofundar nisso!
+> [!Note]
+> Colocando aqui de cara: Precisa mexer muito pouco da parte "programável" do dta para fazer uma ISO modificada.  \
+> Se quiser dar um destaque na sua ISO fazendo algo diferente nos scripts, vale a pena se aprofundar nisso!
 
 
 
