@@ -14,7 +14,8 @@ A pasta deve ficar dessa forma:
 
 # Extraindo o GH2
 
-Caso não saiba usar o cmd, [se acostume!](https://www.google.com/search?q=como+usar+o+prompt+de+comando)
+> [!tip]
+> Caso não saiba usar o cmd, [se acostume!](https://www.google.com/search?q=como+usar+o+prompt+de+comando)
 
 Abra o prompt de comando (cmd) na pasta gh2tuto. Basta clicar no caminho da pasta e digitar cmd
 
