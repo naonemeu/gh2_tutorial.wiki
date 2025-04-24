@@ -1,4 +1,6 @@
-# !!! EM PROGRESSO [WIP] !!!
+| Aviso: Página incompleta.|
+|:---:|
+
 
 Veja em mais detalhes (em inglês): https://archives.somnolescent.net/web/mari_v3/games/gh2/tutorials/animation-reference/
 
