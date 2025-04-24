@@ -1,6 +1,6 @@
 ...hax. ~~haha, entendeu?~~
 
-|Aviso: Eu não manjo da parte gráfica/visual, então, não espere inspirações visuais para o seu hack nessa página. Não é por tanto que o Lisarb vai ser completamente cru quanto a isso.|
+|Aviso: Eu não manjo da parte gráfica/visual, então, não espere inspirações visuais para o seu hack nessa página.          Não é por tanto que o Lisarb vai ser completamente cru quanto a isso.|
 |:---:|
 
 
