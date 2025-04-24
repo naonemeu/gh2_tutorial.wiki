@@ -85,7 +85,7 @@ Fora isso, os eventos [play] e [idle] disfarçam a falta do movimento da boca.
 ![](https://raw.githubusercontent.com/FireFox2000000/Moonscraper-Chart-Editor/refs/heads/master/Moonscraper%20Chart%20Editor/Assets/Art/UI/Tool%20Icons/if_Flag_32476_2.png)
 Em azul/ [E]
 
-## Essenciais
+## Marcadores
 * music_start - Serve como um sinal para começar a música e desativa o efeito da multidão (crowd) conversando.
 * verse - Camera mais 'calma'
 * chorus - Camera mais 'intensa'
@@ -95,6 +95,8 @@ Em azul/ [E]
 * lighting ()
 * lighting (color1)
 * lighting (color2)
+
+**Nota: Os keyframes funcionam somente com o "lighting ()", e somente com os marcadores verse e chorus.**
 
 ## Efeitos
 * lighting (flare)
@@ -115,6 +117,19 @@ Em azul/ [E]
 * crowd_normal_tempo
 
 # Keyframes
+**Nota: Nenhum dos programas antigos do GH2 suporta mexer com isso. Por isso, pode parecer algo novo, mas na verdade sempre esteve ai, só mal documentado.**
+
+Além dos lighting color 1/2, o próprio lighting () tem mais dois tipos de luz sutis, que são controlados por keyframes
+
+Usando o mstogh2, podem ser controlados na faixa Expert Keys no Moonscraper, com o verde avançando, vermelho voltando, e o amarelo reseta pro primeiro
+
+Ou direto no MIDI: Canal TRIGGERS, nota 48 (avança), 49 (volta) e 50 (reseta)
+
+Note que caso queira fazer um loop com keyframes, é preciso fazer isso manualmente, por exemplo:
+
+keyframe 1 -> verde -> keyframe 2 -> verde -> keyframe 3 -> amarelo -> keyframe 1...
+
+keyframe 1 -> verde -> keyframe 2 -> verde -> keyframe 3 -> vermelho -> keyframe 2 -> amarelo -> keyframe 1...
 
 # Guitarra: Fretmapping gambiarra
 Em breve(tm)
