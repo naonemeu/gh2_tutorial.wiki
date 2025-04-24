@@ -135,7 +135,9 @@ keyframe 1 -> verde -> keyframe 2 -> verde -> keyframe 3 -> vermelho -> keyframe
 ## World Effect
 Um efeito extra no venue, como o [efeito de "fogo" na venue 6](https://i.ibb.co/4w91pCXg/LSRB-DBG01-LSRB-DBG01-20250209194103.png)
 
-Usando o mstogh2, podem ser controlados na faixa Expert Keys no Moonscraper, com a nota azul. Ou direto no MIDI: Canal TRIGGERS, nota 52
+Usando o mstogh2, podem ser controlados na faixa Expert Keys no Moonscraper, com a nota azul. 
+
+Ou direto no MIDI: Canal TRIGGERS, nota 52
 
 # Guitarra: Fretmapping gambiarra
 Em breve(tm)
