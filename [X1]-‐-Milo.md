@@ -1,6 +1,6 @@
 ...hax. ~~haha, entendeu?~~
 
-> [!Note]
+> [!Warning]
 > Aviso: Página incompleta.
 
 > [!Note]
