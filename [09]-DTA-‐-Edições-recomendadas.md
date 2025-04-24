@@ -1,5 +1,5 @@
-| Aviso: Página incompleta.|
-|:---:|
+> [!Warning]
+> Aviso: Página incompleta.
 
 # config
 ## mc.dta - Memory Card
