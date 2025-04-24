@@ -1,6 +1,6 @@
-| Aviso: Página incompleta.|
-|:---:|
 
+> [!Warning]
+> Aviso: Página incompleta.
 
 # Arkhelper
 ## Não compila
