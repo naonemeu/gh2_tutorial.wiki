@@ -75,6 +75,9 @@ Tipo de comparações:
 
 
 ## #ifdef/ifndef
+> [!Caution]
+> Ao digitar esse comando, sempre digite tudo em minúsculo e feche corretamente com #endif. O GH2 Debug não avisa se você fez algo de errado aqui.
+
 O DTA também tem o [pre-processador](https://www.inf.ufpr.br/cursos/ci067/Docs/NotasAula/notas-12_pre_processador.html) #ifdef / #ifndef, #else e #endif, que no Deluxe são usados para executar script diferentes dependendo do jogo, (GH2 roda um, GH80s roda outro, GH1 Redux...) **Isso raramente vai ser usado em ISO modificada, fora para testes**
 
 ### Exemplo:
@@ -118,6 +121,9 @@ Usando um [editor hexadecimal](https://mh-nexus.de/en/hxd/), essa identificaçã
 
 
 ## #include/merge
+> [!Caution]
+> Ao criar um novo include, sempre digite tudo em minúsculo e coloque os dta certo. O GH2 Debug não avisa se você fez algo de errado aqui.
+
 Serve para incluir o conteúdo de outro dta "chamando" o arquivo, ao invés de copiar o bloco inteiro. Um dos principais .dta do jogo é o ```ui/init.dta```, e com vários #include de diferentes.dta, o jogo enxerga o init.dta como um dta gigante.
 
 A diferença entre include e merge, exemplo:
