@@ -1,4 +1,6 @@
-# !!! EM PROGRESSO [WIP] !!!
+| Aviso: Página incompleta.|
+|:---:|
+
 
 # Arkhelper
 ## Não compila
