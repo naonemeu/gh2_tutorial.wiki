@@ -68,6 +68,8 @@ Para o snare (vermelho), o movimento é controlado por eventos:
 
 Você pode combinar esses eventos para tocar batidas mais complexas, o que é necessário caso queira pelo menos ter esse movimento acompanhando a música de forma certa. Por exmplo, [allbeat] + [double_time] para fazer tocar notas de 8a constantemente, ou [nobeat] + [double_time] para tocar um ritmo 6/8.
 
+[Veja isso](https://i.ibb.co/JwMRbdVb/drum.png) para ter uma ideia de como funciona cada evento.
+
 ### idle e half/normal/double_tempo
 Alguns dos eventos gerais funcionam diferente na bateria, por causa de animações para mudar entre os modos:
 * [idle] - Demora 1/8 de batida para acontecer. **Coloque isso 1/4 depois da onde querer** 
