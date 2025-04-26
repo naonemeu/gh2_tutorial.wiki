@@ -19,6 +19,9 @@ No entanto, terá partes de como usar as animações e eventos (luzes) na chart,
 * Bastante espaço livre no disco para salvar os projetos/charts e a ISO, no mínimo uns 10GB serão usados somente para ISOs de teste e as charts soltas
 
 # Pastas
+> [!Tip]
+> Recomendo usar os mesmos nomes de pastas e um local parecido, caso não tenha familiaridade com organização de pastas e cmd.
+
 Organize uma pasta especifica para o que for mexer na ISO. Para o tutorial, vou colocar tudo numa pasta chamada **D:\gh2tuto**. Não precisa ser exatamente esse local, esse nome, e nessa pasta, mas, para facilitar na hora de mexer, faça algo parecido.
 
 ![](https://raw.githubusercontent.com/naonemeu/gh2_tutorial/refs/heads/main/img/inicio/img01_folder.jpg)
