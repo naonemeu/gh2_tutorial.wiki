@@ -54,14 +54,18 @@ Crie os dados da música para que possa ser referenciada:
       (vols (0.0 0.0 0.0)) ;Serve somente para diminuir o audio. em Decibels
       (cores (-1 -1 -1)) ;Efeito de eco. Use somente se tiver faixa separada
       (midi_file songs/money/money.mid)) ;local do arquivo  .mid
-	  
-   (song_vs ;para o modo versus
+	
+   #ifndef HX_XBOX
+   ;para o modo versus do GH2 Deluxe - feito para resolver o problema do canal da bateria (ver documentação)
+   ;Não é usado no GH2 normal, e não deve ser usado no Xbox, por isso o "ifndef"
+   (song_vs 
       (name songs/money/money)
       (tracks ((guitar (2)) (bass 2)))
       (pans (-1.0 1.0 0.0))
       (vols (0.0 0.0 0.0))
       (cores (-1 -1 -1))
       (midi_file songs/money/money.mid)) 
+   #endif
 
    (anim_tempo kTempoMedium) ;kTempoMedium ou kTempoFast (acima de ~160BPM)
    (preview 72860 102860) ;Previa, em ms
