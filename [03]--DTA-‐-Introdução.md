@@ -10,6 +10,8 @@ Além do executável do GH2, o famoso "SLUS" que na verdade é um [ELF](https://
 
 DTAs são editados como texto e isso deixa muito mais intuitivo pra mexer, já que se parece mais com uma linguagem de programação (baseado em [Lisp](https://pt.wikipedia.org/wiki/Lisp)). É muito mais fácil encontrar onde tal texto é usado, como mudar sequencias de código do próprio jogo... Não é por tanto que os mods Deluxe fazem coisas que seriam muito entediantes e confusas se o programa usado fosse que nem o DTB Editor.
 
+Por exemplo, se eu quiser descobrir em qual arquivo eu posso colocar mais músicas de menu (os "metaloops"): abro todos os dta no notepad++, coloco para pesquisar em tudo por "metaloop", e ele acha no synth.dta, pronto. Em DTB isso seria muito entediante de fazer.
+
 
 
 
