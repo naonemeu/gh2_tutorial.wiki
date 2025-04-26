@@ -1,6 +1,9 @@
 > [!Note]
 > Novamente, não precisa ser exatamente os mesmos nomes e as mesmas pastas, mas pode ser usado para simplificar a organização das pastas
 
+> [!Tip]
+> Se Souber configurar o PATH, os comandos podem ser chamados diretamente, e em qualquer pasta, por exemplo: somente "arkhelper.exe" ao invés de "ark/arkhelper.exe". Eu uso essa forma direta, mas, para fins de tutorial, vou usar dessa forma "ark/arkhelper.exe"
+
 # Extraindo e instalando
 Instale o Onyx, basta usar a opção padrão que aparecer no instalador.
 
