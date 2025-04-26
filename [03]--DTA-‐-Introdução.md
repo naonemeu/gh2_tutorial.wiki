@@ -5,7 +5,8 @@ Além do executável do GH2, o famoso "SLUS" que na verdade é um [ELF](https://
 
 
 # DTA ou DTB?
-DTBs precisam de programas específicos para serem usados, e também são muito limitados na questão de editar o script, pois a interface é estruturado em arvores. Você vai encontrar muito [código assim](https://pt.wikipedia.org/wiki/%C3%81rvore_(estrutura_de_dados)) ao tentar editar direto em DTB
+> [!Note]
+> DTBs precisam de programas específicos (DTB Editor) para serem usados, e também são muito limitados na questão de editar o script, pois a interface é estruturado [em arvores](https://www.romhacking.net/utilities/screenshots/1281screenshot1.JPG). Você vai encontrar muito [código assim](https://pt.wikipedia.org/wiki/%C3%81rvore_(estrutura_de_dados)) ao tentar editar direto em DTB
 
 DTAs são editados como texto e isso deixa muito mais intuitivo pra mexer, já que se parece mais com uma linguagem de programação (baseado em [Lisp](https://pt.wikipedia.org/wiki/Lisp)). É muito mais fácil encontrar onde tal texto é usado, como mudar sequencias de código do próprio jogo... Não é por tanto que os mods Deluxe fazem coisas que seriam muito entediantes e confusas se o programa usado fosse que nem o DTB Editor.
 
