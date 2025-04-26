@@ -34,7 +34,8 @@ frutas[2] = "Maça"
 
 **Nota: O GH2 tem suporte a texto com acentuação e "ç", porem, é necessário converter o texto para ANSI antes!** 
 
-
+> [!Tip]
+> Se já está se sentindo perdido aqui, considere voltar quanto precisar. O que está escrito daqui pra baixo entra em detalhes para fazer modificações mais avançadas.
 
 
 ## if / else
