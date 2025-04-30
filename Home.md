@@ -5,10 +5,11 @@ Escopo do tutorial:
 * "Instalando" os programas necessários (Completo)
 * Usando os programas (Completo)
 * Extraindo ARK (Completo)
-* Como animar a banda / colocar luzes na chart
-* Editando os scripts
 * Criando ARK (Completo)
 * Testando a ISO (Completo)
+* Como animar a banda e colocar luzes na chart
+* Editando os scripts
+* Editando texturas
 
 Fora do escopo:
 * Tutorial de charting (Como criar do zero, BPM, notas...)
