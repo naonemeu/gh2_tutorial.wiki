@@ -80,6 +80,12 @@ https://www.fosshub.com/Audacity-old.html?dwl=audacity-win-2.4.2.exe
 Use essa versão, não ta perdendo nada com a nova.
 
 
+### Python (3.11 ou mais recente)
+https://www.python.org/downloads/
+
+Será usado para uns scripts relacionados a charting.
+
+
 ## Recomendados
 ### Notepad++
 https://notepad-plus-plus.org/
