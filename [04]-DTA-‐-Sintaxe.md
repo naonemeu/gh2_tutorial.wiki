@@ -192,3 +192,21 @@ Dentro de "mtv_overlay_panel", this sempre vai se referir a esse painel.
 ```sprint``` faz o jogo gerar um único texto com misutra de variáveis e textos próprios 
 
 ```localize``` faz o jogo buscar nos vários locale.dta se existe um texto correspondente a variável.
+
+### Mudar posição de botão
+Documentado por GH2 Deluxe Unified e FilipinDuMods
+```
+{main_career.btn set_local_pos -50 -50 -50}
+[button].btn set_local_pos [X Position] [Size] [Y Position]
+```
+X negativo - move a esquerda
+
+Size negativo - aumenta o tamanho
+
+Y negativo - move para cima
+
+### Mudar cor principal do milo
+Documentado por GH2 Deluxe Unified e FilipinDuMods
+```
+{main set normal_color 10.5]
+```
