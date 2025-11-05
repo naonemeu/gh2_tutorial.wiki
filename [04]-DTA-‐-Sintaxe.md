@@ -193,6 +193,10 @@ Dentro de "mtv_overlay_panel", this sempre vai se referir a esse painel.
 
 ```localize``` faz o jogo buscar nos vários locale.dta se existe um texto correspondente a variável.
 
+
+> [!Warning]
+> Aviso: A partir daqui, conteúdo incompleto.
+
 ### Mudar posição de botão
 Documentado por GH2 Deluxe Unified e FilipinDuMods
 ```
